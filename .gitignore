@@ -1,0 +1,14 @@
+# Generated output (contains private notes/highlights)
+output/
+*.html
+
+# E-Reader database (private content)
+*.db
+books.db
+
+# Local config variants (if you ever add them)
+config.ini
+
+# Windows noise
+Thumbs.db
+Desktop.ini
